@@ -1,0 +1,24 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-size: 40px;
+}
+
+.box-one {
+    background-color: lightcoral;
+    border: 40px solid rebeccapurple;
+    height: 140px;
+    width: 200px;
+    padding: 20px;
+    box-sizing: border-box;
+    margin: 20px;
+}
+
+.box-two {
+    background-color: lightblue;
+    border: 0 solid lightgreen;
+    height: 140px;
+    width: 200px;
+    padding: 20px;
+    margin: 20px;
+}
